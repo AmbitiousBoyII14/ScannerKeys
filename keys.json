@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "keys": [
+    {
+      "key": "ABCD-EFGH-IJKL-MNOP",
+      "active": true,
+      "expiry": "2026-12-31",
+      "max_devices": 3,
+      "devices": []
+    }
+  ],
+  "banned_devices": []
+}
